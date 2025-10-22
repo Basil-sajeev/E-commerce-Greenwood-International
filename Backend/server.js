@@ -4,6 +4,7 @@ const mongoose = require('mongoose');
 require('dotenv').config()
 const bodyParser = require('body-parser');
 const cors = require('cors');
+const userRoute = require("./routes/user")
 
 const connectWithDatabase = async () => {
     try {
